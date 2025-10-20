@@ -6,6 +6,7 @@
  * корректно переводимых из строки в численный вид.
  */
 export function calculateSum(values) {
-
+  let sum = 0;
+  
   return 0
 }

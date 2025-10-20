@@ -33,7 +33,7 @@ console.log(result) //  30
 ```js
 const data = [1, 2, 3, 4, 5]
 reverseArray(data) // [5, 4, 3, 2, 1]
-
+// без ретерна и без нового массива
 console.log(data)  // [5, 4, 3, 2, 1]
 ```
 
