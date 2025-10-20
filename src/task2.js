@@ -1,12 +1,14 @@
 /**
  * @param {string[]} values - Массив строк
  * @returns {number} Сумма по численным данным
- * 
- * @description Подсчет суммы элементов массива, 
+ *
+ * @description Подсчет суммы элементов массива,
  * корректно переводимых из строки в численный вид.
  */
 export function calculateSum(values) {
-  let sum = 0;
-  
-  return 0
+    let sum = 0;
+
+    
+
+    return 0;
 }
